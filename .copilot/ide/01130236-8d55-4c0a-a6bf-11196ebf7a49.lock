@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-861ba3eb-4ba3-4040-a433-6a296118c445.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce 81e2122d-205d-458c-8d96-01d1b149902e"
+  },
+  "pid": 13868,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1784031546768,
+  "workspaceFolders": [
+    "c:\\Users\\fn0001\\OneDrive - フォーラム情報アカデミー専門学校\\デスクトップ\\ruisu"
+  ],
+  "isTrusted": true
+}
